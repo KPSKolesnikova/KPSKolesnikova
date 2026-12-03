@@ -1,73 +1,54 @@
-<img src="./assets/aurora/hero.svg" alt="Polina Kolesnikova — Business Analyst and Product Owner · Healthcare, Data and AI" width="100%" />
+<img src="./assets/professional/header.svg" alt="Polina Kolesnikova — Business Analyst | AI Business Analyst. Enterprise AI, requirements and process automation." width="100%" />
 
-<p>
-<a href="https://github.com/KPSKolesnikova/clinical-compass"><img src="./assets/aurora/projects.svg" alt="Explore Clinical Compass" width="200" /></a>
-<a href="https://github.com/KPSKolesnikova/KPSKolesnikova/raw/refs/heads/main/cv/Polina-Kolesnikova-CV-template.pdf"><img src="./assets/aurora/cv.svg" alt="Download CV template PDF" width="200" /></a>
-<a href="https://www.linkedin.com/in/polina-kolesnikova-a86567447/"><img src="./assets/aurora/linkedin.svg" alt="Polina Kolesnikova on LinkedIn" width="200" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/polina-kolesnikova-a86567447/) · [CV — English](./cv/Polina-Kolesnikova-CV-EN.pdf) · [CV — Русский](./cv/Polina-Kolesnikova-CV-RU.pdf) · [Email](mailto:ps.kolesnikova@gmail.com)
 
-<a href="https://github.com/KPSKolesnikova/clinical-compass"><img src="./assets/aurora/project.svg" alt="Clinical Compass — demonstration prototype with fictional records" width="100%" /></a>
+## Profile
 
-<p>
-<a href="https://github.com/KPSKolesnikova/clinical-compass/blob/main/docs/pitch/clinical-compass-defense.pdf"><img src="./assets/aurora/presentation.svg" alt="View project presentation" width="200" /></a>
-<a href="https://github.com/KPSKolesnikova/clinical-compass/blob/main/docs/physician-support-algorithm.md"><img src="./assets/aurora/algorithm.svg" alt="Read the algorithm documentation" width="200" /></a>
-</p>
+I'm a Business Analyst working at the intersection of business requirements, enterprise AI and process automation. My experience in healthcare technology includes product discovery, business case development, solution testing and AI quality evaluation.
 
-<a href="https://github.com/KPSKolesnikova/sprachlabor-duo"><img src="./assets/aurora/sprachlabor.svg" alt="Sprachlabor — German learning studio for A1–C1 with themed practice and exam preparation" width="100%" /></a>
+At MMC (My Medical Center), I led business analysis across three enterprise AI initiatives, taking proposals from concept to investment approval. I developed an AI evaluation methodology, compared AI outputs with expert assessments, coordinated junior analysts and worked with senior stakeholders on product strategy and implementation planning.
 
-<p><a href="https://sprachlabor-duo-2028.ps-kolesnikova.chatgpt.site">Open the app</a> · <a href="https://github.com/KPSKolesnikova/sprachlabor-duo">Source and methodology</a></p>
+My earlier internship at MVS (Medical Visual Systems) involved customer data, audience segmentation and marketing analytics using SQL and Python.
 
-<img src="./assets/aurora/about.svg" alt="About Polina — AI adoption in medical information systems, requirements, solution testing and quality evaluation. Final-year Business Informatics student at Plekhanov Russian University of Economics." width="100%" />
+Based in Tbilisi, Georgia. Open to international remote opportunities in Business Analysis, AI Implementation and Product Ownership.
 
-<img src="./assets/aurora/skills-detailed.svg" alt="Python, SQL, Statistics; ML foundations — data preparation, validation and model metrics; learning. Requirements gathering, solution testing, AI quality evaluation. JavaScript, TypeScript, C++. Russian C1, English C1, German A2." width="100%" />
+## Areas of work
 
-<img src="./assets/aurora/roadmap.svg" alt="Learning journey — four planned courses; expand a course for details" width="100%" />
+- **Business analysis:** requirements engineering, BPMN, UML, business cases and stakeholder management.
+- **AI evaluation:** evaluation methodology, hypothesis testing, solution testing and comparison with expert assessments.
+- **Product development:** product discovery, process automation opportunities and implementation planning.
+- **Technical foundation:** SQL and Python at a basic level; REST APIs and Postman. Continuing to develop practical skills in data analysis and machine learning.
 
-<details>
-<summary><strong>01 · BPMN &amp; process modelling</strong> · Camunda Academy</summary>
+## Selected projects
 
-<img src="./assets/aurora/course-1.svg" alt="BPMN process modelling; free learning and an assessed learning badge." width="100%" />
+### [Clinical Compass](https://github.com/KPSKolesnikova/clinical-compass)
 
-<p>
-<a href="https://academy.camunda.com/"><img src="./assets/aurora/course.svg" alt="Open Camunda Academy course" width="180" /></a>
-<a href="https://www.credly.com/org/camunda/badge/camunda-knowledge-bpmn"><img src="./assets/aurora/credential.svg" alt="Credential requirements" width="180" /></a>
-</p>
+A demonstration prototype exploring structured clinical workflows and physician support. The project uses fictional records and is not clinically validated for real patient care.
 
-</details>
+[Source code](https://github.com/KPSKolesnikova/clinical-compass) · [Presentation](https://github.com/KPSKolesnikova/clinical-compass/blob/main/docs/pitch/clinical-compass-defense.pdf) · [Algorithm documentation](https://github.com/KPSKolesnikova/clinical-compass/blob/main/docs/physician-support-algorithm.md)
 
-<details>
-<summary><strong>02 · Product judgment</strong> · Pendo × Mind the Product</summary>
+### [Sprachlabor](https://github.com/KPSKolesnikova/sprachlabor-duo)
 
-<img src="./assets/aurora/course-2.svg" alt="Product judgment; free course and a verifiable completion badge." width="100%" />
+A German learning project with structured practice and exam preparation. An independent project exploring learning experience design and web development.
 
-<p>
-<a href="https://www.pendo.io/learninglab/"><img src="./assets/aurora/course.svg" alt="Open Pendo × Mind the Product course" width="180" /></a>
+[Open the app](https://sprachlabor-duo-2028.ps-kolesnikova.chatgpt.site) · [Source and methodology](https://github.com/KPSKolesnikova/sprachlabor-duo)
 
-</p>
+## Education & languages
 
-</details>
+**Plekhanov Russian University of Economics** — Bachelor's programme in Business Informatics, Analytics track · 2024–2027  
+**Peter the Great St. Petersburg Polytechnic University** — Business Informatics studies · 2023–2024
+
+Russian — native · English — C1 · German — A2
 
 <details>
-<summary><strong>03 · Agile delivery</strong> · HP LIFE</summary>
+<summary><strong>Learning plan</strong></summary>
 
-<img src="./assets/aurora/course-3.svg" alt="Agile Project Management; free course and downloadable completion certificate." width="100%" />
+Resources in my learning plan, rather than a list of completed certifications:
 
-<p>
-<a href="https://www.life-global.org/news/agile-project-management"><img src="./assets/aurora/course.svg" alt="Open HP LIFE course" width="180" /></a>
-<a href="https://www.life-global.org/help"><img src="./assets/aurora/credential.svg" alt="Credential requirements" width="180" /></a>
-</p>
-
-</details>
-
-<details>
-<summary><strong>04 · Project foundations</strong> · PMI KICKOFF</summary>
-
-<img src="./assets/aurora/course-4.svg" alt="Project foundations; free course and shareable completion badge." width="100%" />
-
-<p>
-<a href="https://www.pmi.org/kickoff"><img src="./assets/aurora/course.svg" alt="Open PMI KICKOFF course" width="180" /></a>
-
-</p>
+- [BPMN & process modelling — Camunda Academy](https://academy.camunda.com/) · [Badge requirements](https://www.credly.com/org/camunda/badge/camunda-knowledge-bpmn)
+- [Product judgment — Pendo × Mind the Product](https://www.pendo.io/learninglab/)
+- [Agile Project Management — HP LIFE](https://www.life-global.org/news/agile-project-management) · [Certificate information](https://www.life-global.org/help)
+- [Project foundations — PMI KICKOFF](https://www.pmi.org/kickoff)
 
 </details>
 
@@ -80,8 +61,9 @@
 </details>
 <!-- analytics:end -->
 
-<img src="./assets/aurora/footer.svg" alt="Profile views — approximate page hits since counter setup" width="100%" />
+<details>
+<summary>Profile views</summary>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=KPSKolesnikova&amp;label=PAGE+VIEWS&amp;color=7545D6&amp;style=for-the-badge" alt="Profile page hits, not unique visitors" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=KPSKolesnikova&amp;label=PROFILE+VIEWS&amp;color=334155&amp;style=flat-square" alt="Approximate profile page hits, not unique visitors" />
+
+</details>
