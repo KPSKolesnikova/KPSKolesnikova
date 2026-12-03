@@ -4,20 +4,44 @@
 
 ## Profile
 
-I'm a Business Analyst working at the intersection of business requirements, enterprise AI and process automation. My experience in healthcare technology includes product discovery, business case development, solution testing and AI quality evaluation.
+Business Analyst with 3 years of experience in AI, MedTech and Digital Transformation.
 
-At MMC (My Medical Center), I led business analysis across three enterprise AI initiatives, taking proposals from concept to investment approval. I developed an AI evaluation methodology, compared AI outputs with expert assessments, coordinated junior analysts and worked with senior stakeholders on product strategy and implementation planning.
+- Contributed to revenue protection and financial loss reduction through data-driven business process optimization;
+- Designed enterprise automation solutions targeting 90% process coverage and an 18-fold increase in review capacity;
+- Developed analytical frameworks for performance evaluation, hypothesis testing, and strategic investment decisions;
+- Identified cost optimization opportunities through technology consolidation and business process redesign;
+- Led junior team members and managed multiple AI initiatives from product discovery to technical integration.
 
-My earlier internship at MVS (Medical Visual Systems) involved customer data, audience segmentation and marketing analytics using SQL and Python.
+My strength is combining analytical thinking with a strong understanding of business and technology. I enjoy working with complex data, identifying opportunities for growth and optimization, and developing products that solve real business problems.
 
-Based in Tbilisi, Georgia. Open to international remote opportunities in Business Analysis, AI Implementation and Product Ownership.
+Currently based in Tbilisi, planning to relocate to Europe. Open to international remote opportunities and long-term collaboration.
 
-## Areas of work
+## Experience
 
-- **Business analysis:** requirements engineering, BPMN, UML, business cases and stakeholder management.
-- **AI evaluation:** evaluation methodology, hypothesis testing, solution testing and comparison with expert assessments.
-- **Product development:** product discovery, process automation opportunities and implementation planning.
-- **Technical foundation:** SQL and Python at a basic level; REST APIs and Postman. Continuing to develop practical skills in data analysis and machine learning.
+### MMC, My Medical Center Digital Solutions LLC
+June 2025 – December 2026  
+Healthcare technology and digital transformation
+
+Led business analysis and product development across three enterprise AI initiatives focused on operational efficiency, financial performance, and business process automation. Managed junior team members and worked directly with senior stakeholders on product strategy, investment decisions, and implementation.
+
+- Developed three AI projects from concept to investment approval, securing approximately €1.65M in funding. All three were selected from seven competing initiatives.
+- Identified an opportunity to automate medical documentation review across five clinics, developing a solution designed to replace most manual checks.
+- Identified opportunities to reduce annual financial losses of over €110K through data analysis, risk assessment, and business process optimization.
+- Developed an AI evaluation methodology, conducted hypothesis testing, benchmarked model performance against expert assessments, and led junior analysts across multiple projects.
+
+### MVS, Medical Visual Systems
+May 2020 – September 2023  
+Medical technology and digital healthcare solutions
+
+Worked with customer data and marketing analytics to support customer acquisition, audience segmentation, and marketing strategy.
+
+- Analyzed customer behavior and marketing performance using SQL and Python, identifying opportunities to improve conversion and customer engagement.
+- Conducted customer segmentation and audience analysis for industry events, supporting targeted marketing initiatives and lead generation.
+- Developed analytical reports to track marketing performance and support business decisions.
+
+## Skills
+
+Requirements Engineering, BPMN, UML, Business Cases, Stakeholder Management, AI Evaluation, Hypothesis Testing, Product Discovery, Agile, SQL (basic), Python (basic), REST API / Postman.
 
 ## Selected projects
 
