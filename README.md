@@ -1,47 +1,42 @@
-<img src="./assets/professional/header.svg" alt="Polina Kolesnikova — Business Analyst | AI Business Analyst. Enterprise AI, requirements and process automation." width="100%" />
+# Polina Kolesnikova — Business Analyst | Product & AI Analytics
 
-[LinkedIn](https://www.linkedin.com/in/polina-kolesnikova-a86567447/) · [CV — English](./cv/Polina-Kolesnikova-CV-EN.pdf) · [CV — Русский](./cv/Polina-Kolesnikova-CV-RU.pdf) · [Email](mailto:ps.kolesnikova@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/polina-kolesnikova-a86567447/) · [Email](mailto:ps.kolesnikova@gmail.com)
 
 ## Profile
 
-Business Analyst with 3 years of experience in AI, MedTech and Digital Transformation.
+Business Analyst with experience in AI-powered healthcare products and medical video platforms. My strength is combining analytical thinking with business sense: building evaluation frameworks from the ground up, identifying growth opportunities, and translating hypotheses into measurable product outcomes.
 
-- Contributed to revenue protection and financial loss reduction through data-driven business process optimization;
-- Designed enterprise automation solutions targeting 90% process coverage and an 18-fold increase in review capacity;
-- Developed analytical frameworks for performance evaluation, hypothesis testing, and strategic investment decisions;
-- Identified cost optimization opportunities through technology consolidation and business process redesign;
-- Led junior team members and managed multiple AI initiatives from product discovery to technical integration.
-
-My strength is combining analytical thinking with a strong understanding of business and technology. I enjoy working with complex data, identifying opportunities for growth and optimization, and developing products that solve real business problems.
-
-Currently based in Tbilisi, planning to relocate to Europe. Open to international remote opportunities and long-term collaboration.
+Open to remote international opportunities and relocation.
 
 ## Experience
 
-### MMC, My Medical Center Digital Solutions LLC
-June 2025 – December 2026  
-Healthcare technology and digital transformation
+### MMC — Business Analyst / Product Owner
+June 2025 – December 2026
 
-Led business analysis and product development across three enterprise AI initiatives focused on operational efficiency, financial performance, and business process automation. Managed junior team members and worked directly with senior stakeholders on product strategy, investment decisions, and implementation.
+Built evaluation frameworks for three AI products across five healthcare facilities covering 500K+ medical records annually.
 
-- Developed three AI projects from concept to investment approval, securing approximately €1.65M in funding. All three were selected from seven competing initiatives.
-- Identified an opportunity to automate medical documentation review across five clinics, developing a solution designed to replace most manual checks.
-- Identified opportunities to reduce annual financial losses of over €110K through data analysis, risk assessment, and business process optimization.
-- Developed an AI evaluation methodology, conducted hypothesis testing, benchmarked model performance against expert assessments, and led junior analysts across multiple projects.
+- Achieved 87% AI accuracy in benchmarking against expert assessments.
+- Designed an AI solution targeting an 18x increase in review coverage.
+- Identified €110K+ in annual revenue protection opportunities through financial analysis.
+- Designed AI workflows targeting an 80% reduction in manual review time.
+- Benchmarked nine AI solutions across 20+ evaluation criteria.
 
-### MVS, Medical Visual Systems
-May 2020 – September 2023  
-Medical technology and digital healthcare solutions
+### Medical Visual Systems — Medikt
+Product & Marketing Analytics Intern | May 2020 – September 2023
 
-Worked with customer data and marketing analytics to support customer acquisition, audience segmentation, and marketing strategy.
+Supported product growth through funnel analysis, audience segmentation and content performance analysis.
 
-- Analyzed customer behavior and marketing performance using SQL and Python, identifying opportunities to improve conversion and customer engagement.
-- Conducted customer segmentation and audience analysis for industry events, supporting targeted marketing initiatives and lead generation.
-- Developed analytical reports to track marketing performance and support business decisions.
+- Increased video CTR by 12.5% and registration conversion by 11% through content and funnel analysis.
+- Increased average watch time by 14.3% and video completion rate by 12.5% through audience segmentation.
+- Improved 7-day retention by 12.5% through user behavior analysis.
 
 ## Skills
 
-Requirements Engineering, BPMN, UML, Business Cases, Stakeholder Management, AI Evaluation, Hypothesis Testing, Product Discovery, Agile, SQL (basic), Python (basic), REST API / Postman.
+SQL, Python, Pandas, NumPy, Excel, Power BI, Git, GitHub, REST API / Postman
+
+Product Metrics, Customer Segmentation, KPI Reporting, Financial Analysis, Hypothesis Testing, A/B Testing, Mathematical Statistics
+
+Product Discovery, Requirements Engineering, BPMN, UML, AI Evaluation, Model Benchmarking
 
 ## Selected projects
 
