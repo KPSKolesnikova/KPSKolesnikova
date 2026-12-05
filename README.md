@@ -1,5 +1,7 @@
 # Polina Kolesnikova — Business Analyst | Product & AI Analytics
 
+![Polina Kolesnikova — Business Analyst | Product & AI Analytics](./assets/professional/header.svg)
+
 [LinkedIn](https://www.linkedin.com/in/polina-kolesnikova-a86567447/) · [Email](mailto:ps.kolesnikova@gmail.com)
 
 ## Profile
@@ -13,7 +15,9 @@ Open to remote international opportunities and relocation.
 ### MMC — Business Analyst / Product Owner
 June 2025 – December 2026
 
-Built evaluation frameworks for three AI products across five healthcare facilities covering 500K+ medical records annually.
+Healthcare & AI products · 500K+ medical records annually
+
+Built evaluation frameworks for three AI products across five healthcare facilities.
 
 - Achieved 87% AI accuracy in benchmarking against expert assessments.
 - Designed an AI solution targeting an 18x increase in review coverage.
@@ -54,7 +58,7 @@ A German learning project with structured practice and exam preparation. An inde
 
 ## Education & languages
 
-**Plekhanov Russian University of Economics** — Bachelor's programme in Business Informatics, Analytics track · 2024–2027  
+**Plekhanov Russian University of Economics** — BSc programme in Business Informatics · 2024–2027 (expected)  
 **Peter the Great St. Petersburg Polytechnic University** — Business Informatics studies · 2023–2024
 
 Russian — native · English — C1 · German — A2
